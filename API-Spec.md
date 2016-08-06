@@ -1,5 +1,8 @@
-| Tables   |      Are      |  Cool |
+#第一階段
+| Methos   |     API Path      |  Description |
 |----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| GET |  /1/post | 讀取所有文章 |
+| GET |  /1/post/:id   |  讀取指定的文章（：ID） |
+| POST | /1/post |  建立新標題、新文章 |
+| PUT | /1/post/:id |    修改指定的資訊 |
+| DELETE | /1/post/:id |   刪除指定的文章 |
